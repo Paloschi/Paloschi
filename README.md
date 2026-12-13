@@ -68,6 +68,12 @@
 
 ### 1. AquaCrop-Grid <sub>[Repository](https://github.com/Paloschi/aquacrop-grid)</sub>
 
+<p>
+  <a href="https://github.com/Paloschi/AquaGrid">
+    <img src="https://img.shields.io/github/stars/Paloschi/AquaGrid?style=for-the-badge&label=%E2%98%85" alt="GitHub stars" />
+  </a>
+</p>
+
 Open-source **pixel-wise AquaCrop** on rasters: zarr climate and sowing in, yield and biomass grids out. Daily kernels compiled with Numba (CPU + CUDA GPU), bit-exact against AquaCrop-OSPy. Per-pixel soil from HiHydroSoil hydraulics or sand/silt/clay texture.
 
 *Early stage — we are just getting this project started.*
