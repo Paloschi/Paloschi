@@ -74,15 +74,7 @@ Open-source **pixel-wise AquaCrop** on rasters: zarr climate and sowing in, yiel
 
 **Tech:** Python, Numba, CUDA, xarray, zarr, AquaCrop  
 
-### 2. TabGeo <sub>[Repository](https://github.com/Paloschi/tabgeo.com.br) · [Live](https://tabgeo.com.br)</sub>
-
-Content platform for geospatial professionals who need practical, high-value material.
-
-*Early stage — we are just getting this project started.*
-
-**Tech:** Next.js, React, Node.js, PostgreSQL, Jest  
-
-### 3. Picsel <sub>[Website](https://picsel.com.br)</sub>
+### 2. Picsel <sub>[Website](https://picsel.com.br)</sub>
 
 Co-founded geospatial platform for agricultural insurance. I own the stack end to end — remote crop inspection, cotton stand-count, and Vision Suite, where insurers inspect satellite evidence on the map. Rural quotations went from several days to about 3 minutes.
 
@@ -92,12 +84,12 @@ Co-founded geospatial platform for agricultural insurance. I own the stack end t
 
 **Tech:** Python, GDAL, GeoPandas, Rasterio, PostGIS, Google Earth Engine, Sentinel/HLS, NDVI, GeoTIFF/COG, TensorFlow, AWS Step Functions, Metaflow, Leaflet  
 
-### 4. Eco Grade <sub>[Website](https://eco-grade.com)</sub>
+### 3. Eco Grade <sub>[Website](https://eco-grade.com)</sub>
 
 B2B sustainability marketplace for the EU (eco grade GmbH) — from compliance-gated seller onboarding to Stripe subscriptions with EU VAT.  
 **Tech:** Next.js, React, PostgreSQL, Stripe, Vitest  
 
-### 5. SapFlow Logger <sub>[Repository](https://github.com/Paloschi/sapflow-logger)</sub>
+### 4. SapFlow Logger <sub>[Repository](https://github.com/Paloschi/sapflow-logger)</sub>
 
 Open-source **Granier-style sap-flow field logger** (ESP32, microSD, Bluetooth Low Energy, phone download). Hardware 6.0 is open in this repo; earlier thesis-era units supported Caatinga work at INPE. [Demo video](https://www.youtube.com/watch?v=al5Gi5oz8YY&t=558s) (Portuguese).
 
@@ -111,7 +103,7 @@ Open-source **Granier-style sap-flow field logger** (ESP32, microSD, Bluetooth L
 
 **Tech:** ESP32, Arduino, BLE, SD, RTClib / INA219 / thermocouple  
 
-### 6. CyMP <sub>[Repository](https://github.com/Paloschi/CyMP)</sub>
+### 5. CyMP <sub>[Repository](https://github.com/Paloschi/CyMP)</sub>
 
 Open-source **Crop-yield Modeling Platform** for spatial agricultural yield estimation (FAO water balance on MODIS / ECMWF rasters), developed at UNIOESTE–LEA. AquaCrop-Grid started from this lineage. Software registration **INPI BR 51 2017 000623-7**.
 
